@@ -1,6 +1,6 @@
 # Olá, eu sou a Gabrielly 👋
 
-### Desenvolvedora em formação | Flutter, Dart, Python e Firebase
+### Desenvolvedora em formação 
 
 Sou empreendedora e estou aprendendo desenvolvimento de software por meio de projetos próprios. Gosto de criar ferramentas úteis e explorar novas possibilidades com tecnologia e inteligência artificial.
 
