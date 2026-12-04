@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou a Gabrielly 👋
 
-<!--
-**gabriellysaif/gabriellysaif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desenvolvedora em formação | Flutter, Dart, Python e Firebase
 
-Here are some ideas to get you started:
+Sou empreendedora e estou aprendendo desenvolvimento de software por meio de projetos próprios. Gosto de criar ferramentas úteis e explorar novas possibilidades com tecnologia e inteligência artificial.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projetos
+
+- **Sky Cell** — aplicativo de gestão de loja com vendas, estoque, clientes e assistência técnica.
+- **Sky Animation AI** — aplicativo desktop em Python para criação de vídeos animados com ferramentas de IA.
+
+*Os repositórios desses projetos são privados.*
+
+## 🎯 Meu objetivo
+
+Continuar aprendendo e me preparar para iniciar minha carreira na área de tecnologia.
+
+---
+
+Obrigada por visitar meu perfil! 😊
